@@ -1,7 +1,7 @@
 {
   "contributors": 162,
   "createdAt": "2016-10-21T00:51:45Z",
-  "fetchedAt": "2026-11-28T05:22:50.669Z",
+  "fetchedAt": "2026-11-29T05:23:02.938Z",
   "forks": 979,
   "latestRelease": {
     "publishedAt": "2018-04-13T19:42:46Z",
@@ -12,7 +12,7 @@
   "pushedAt": "2026-11-14T03:31:50Z",
   "repo": "Cloud-CV/EvalAI",
   "sizeKB": 68284,
-  "stars": 2049,
+  "stars": 2050,
   "weeklyCommits": [
     0,
     0,
