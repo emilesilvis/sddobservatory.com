@@ -1,8 +1,8 @@
 {
   "contributors": 18,
   "createdAt": "2025-07-17T04:41:37Z",
-  "fetchedAt": "2026-11-29T05:23:43.151Z",
-  "forks": 284,
+  "fetchedAt": "2026-12-01T05:32:09.646Z",
+  "forks": 283,
   "latestRelease": {
     "publishedAt": "2026-09-23T07:30:18Z",
     "tag": "v3.1.0"
@@ -12,7 +12,7 @@
   "pushedAt": "2026-10-22T03:43:11Z",
   "repo": "gotalab/cc-sdd",
   "sizeKB": 7538,
-  "stars": 3783,
+  "stars": 3785,
   "weeklyCommits": [
     0,
     4,

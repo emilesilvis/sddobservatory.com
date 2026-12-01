@@ -1,7 +1,7 @@
 {
   "contributors": 8,
   "createdAt": "2026-02-28T11:21:13Z",
-  "fetchedAt": "2026-11-30T05:25:46.969Z",
+  "fetchedAt": "2026-12-01T05:30:52.461Z",
   "forks": 27,
   "latestRelease": {
     "publishedAt": "2026-11-26T13:13:05Z",
@@ -12,7 +12,7 @@
   "pushedAt": "2026-11-26T14:13:15Z",
   "repo": "AI-Unified-Process/marketplace",
   "sizeKB": 4472,
-  "stars": 173,
+  "stars": 174,
   "weeklyCommits": [
     23,
     4,
