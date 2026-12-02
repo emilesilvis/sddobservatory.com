@@ -1,18 +1,18 @@
 {
-  "contributors": 232,
+  "contributors": 233,
   "createdAt": "2017-02-16T17:15:47Z",
-  "fetchedAt": "2026-12-01T05:32:10.676Z",
-  "forks": 252,
+  "fetchedAt": "2026-12-02T05:31:06.309Z",
+  "forks": 253,
   "latestRelease": {
     "publishedAt": "2026-11-30T13:39:57Z",
     "tag": "@growi/pluginkit@1.2.15"
   },
   "license": "MIT",
-  "openIssues": 91,
-  "pushedAt": "2026-12-01T05:14:36Z",
+  "openIssues": 93,
+  "pushedAt": "2026-12-02T03:54:48Z",
   "repo": "growilabs/growi",
-  "sizeKB": 221962,
-  "stars": 1480,
+  "sizeKB": 221195,
+  "stars": 1481,
   "weeklyCommits": [
     139,
     119,
@@ -62,9 +62,9 @@
     112,
     439,
     164,
-    339,
-    448,
-    234,
-    8
+    341,
+    450,
+    240,
+    73
   ]
 }
