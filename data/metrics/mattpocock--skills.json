@@ -1,8 +1,8 @@
 {
   "contributors": 10,
   "createdAt": "2026-02-03T11:15:53Z",
-  "fetchedAt": "2026-12-02T05:31:19.011Z",
-  "forks": 28430,
+  "fetchedAt": "2026-12-03T05:32:10.915Z",
+  "forks": 28505,
   "latestRelease": {
     "publishedAt": "2026-10-29T10:27:41Z",
     "tag": "v1.3.2"
@@ -12,7 +12,7 @@
   "pushedAt": "2026-11-30T22:42:24Z",
   "repo": "mattpocock/skills",
   "sizeKB": 2551,
-  "stars": 337305,
+  "stars": 338041,
   "weeklyCommits": [
     0,
     0,

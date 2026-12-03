@@ -1,18 +1,18 @@
 {
   "contributors": 23,
   "createdAt": "2025-11-29T17:37:26Z",
-  "fetchedAt": "2026-12-02T05:29:59.627Z",
+  "fetchedAt": "2026-12-03T05:30:49.748Z",
   "forks": 1800,
   "latestRelease": {
     "publishedAt": "2026-02-09T11:28:10Z",
     "tag": "v0.4.0"
   },
   "license": "AGPL-3.0",
-  "openIssues": 69,
+  "openIssues": 68,
   "pushedAt": "2026-12-02T04:35:12Z",
   "repo": "Anionex/banana-slides",
-  "sizeKB": 90065,
-  "stars": 16117,
+  "sizeKB": 90066,
+  "stars": 16125,
   "weeklyCommits": [
     67,
     23,
