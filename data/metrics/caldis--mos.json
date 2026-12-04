@@ -1,18 +1,18 @@
 {
   "contributors": 49,
   "createdAt": "2017-01-27T12:12:48Z",
-  "fetchedAt": "2026-12-03T05:31:00.642Z",
-  "forks": 725,
+  "fetchedAt": "2026-12-04T05:24:29.316Z",
+  "forks": 723,
   "latestRelease": {
-    "publishedAt": "2026-12-02T15:47:53Z",
-    "tag": "4.4.0"
+    "publishedAt": "2026-12-03T17:12:36Z",
+    "tag": "4.4.1"
   },
   "license": "NOASSERTION",
-  "openIssues": 432,
-  "pushedAt": "2026-12-03T02:44:12Z",
+  "openIssues": 431,
+  "pushedAt": "2026-12-04T04:36:25Z",
   "repo": "Caldis/Mos",
-  "sizeKB": 89222,
-  "stars": 22052,
+  "sizeKB": 89281,
+  "stars": 22061,
   "weeklyCommits": [
     1,
     1,
@@ -65,6 +65,6 @@
     0,
     1,
     9,
-    6
+    32
   ]
 }

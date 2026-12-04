@@ -1,7 +1,7 @@
 {
   "contributors": 163,
   "createdAt": "2024-04-08T03:23:35Z",
-  "fetchedAt": "2026-12-03T05:31:26.043Z",
+  "fetchedAt": "2026-12-04T05:25:04.194Z",
   "forks": 2164,
   "latestRelease": {
     "publishedAt": "2026-11-15T11:16:07Z",
@@ -12,7 +12,7 @@
   "pushedAt": "2026-12-02T07:45:04Z",
   "repo": "RSSNext/Folo",
   "sizeKB": 79267,
-  "stars": 39412,
+  "stars": 39420,
   "weeklyCommits": [
     0,
     7,
