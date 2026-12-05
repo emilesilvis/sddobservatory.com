@@ -1,18 +1,18 @@
 {
   "contributors": 6,
   "createdAt": "2025-03-13T16:03:43Z",
-  "fetchedAt": "2026-12-04T05:25:05.440Z",
+  "fetchedAt": "2026-12-05T05:23:37.384Z",
   "forks": 111,
   "latestRelease": {
-    "publishedAt": "2026-12-02T11:07:53Z",
-    "tag": "desktop/v2.1.0-build.9"
+    "publishedAt": "2026-12-04T06:12:17Z",
+    "tag": "desktop/v2.2.0-build.8"
   },
   "license": "AGPL-3.0",
-  "openIssues": 104,
-  "pushedAt": "2026-12-04T04:56:55Z",
+  "openIssues": 105,
+  "pushedAt": "2026-12-05T05:18:05Z",
   "repo": "UniClipboard/UniClipboard",
-  "sizeKB": 117422,
-  "stars": 2126,
+  "sizeKB": 122048,
+  "stars": 2133,
   "weeklyCommits": [
     0,
     0,
@@ -65,6 +65,6 @@
     200,
     120,
     276,
-    335
+    392
   ]
 }
