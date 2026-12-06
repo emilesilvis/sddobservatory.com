@@ -1,7 +1,7 @@
 {
   "contributors": 162,
   "createdAt": "2016-10-21T00:51:45Z",
-  "fetchedAt": "2026-12-05T05:23:15.325Z",
+  "fetchedAt": "2026-12-06T05:23:21.493Z",
   "forks": 979,
   "latestRelease": {
     "publishedAt": "2018-04-13T19:42:46Z",
@@ -14,7 +14,6 @@
   "sizeKB": 68284,
   "stars": 2052,
   "weeklyCommits": [
-    0,
     0,
     0,
     0,
@@ -61,6 +60,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,

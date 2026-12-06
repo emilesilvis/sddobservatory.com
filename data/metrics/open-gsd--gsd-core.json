@@ -1,20 +1,19 @@
 {
   "contributors": 192,
   "createdAt": "2026-05-22T11:36:21Z",
-  "fetchedAt": "2026-12-05T05:24:30.005Z",
-  "forks": 869,
+  "fetchedAt": "2026-12-06T05:25:22.796Z",
+  "forks": 871,
   "latestRelease": {
     "publishedAt": "2026-11-29T19:28:28Z",
     "tag": "v1.24.0"
   },
   "license": "MIT",
-  "openIssues": 498,
-  "pushedAt": "2026-12-05T05:23:28Z",
+  "openIssues": 505,
+  "pushedAt": "2026-12-06T05:22:06Z",
   "repo": "open-gsd/gsd-core",
-  "sizeKB": 101175,
-  "stars": 12061,
+  "sizeKB": 101279,
+  "stars": 12071,
   "weeklyCommits": [
-    0,
     88,
     2,
     14,
@@ -65,6 +64,7 @@
     62,
     139,
     141,
-    39
+    42,
+    1
   ]
 }

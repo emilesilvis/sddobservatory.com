@@ -1,8 +1,8 @@
 {
   "contributors": 79,
   "createdAt": "2026-03-15T02:30:51Z",
-  "fetchedAt": "2026-12-05T05:23:19.778Z",
-  "forks": 8128,
+  "fetchedAt": "2026-12-06T05:23:26.033Z",
+  "forks": 8136,
   "latestRelease": {
     "publishedAt": "2026-11-15T12:10:30Z",
     "tag": "v2.9.8"
@@ -12,7 +12,7 @@
   "pushedAt": "2026-11-25T06:30:57Z",
   "repo": "Egonex-AI/Understand-Anything",
   "sizeKB": 35722,
-  "stars": 95493,
+  "stars": 95571,
   "weeklyCommits": [
     0,
     0,

@@ -1,20 +1,19 @@
 {
   "contributors": 8,
   "createdAt": "2026-02-28T11:21:13Z",
-  "fetchedAt": "2026-12-05T05:22:55.499Z",
+  "fetchedAt": "2026-12-06T05:22:57.622Z",
   "forks": 28,
   "latestRelease": {
     "publishedAt": "2026-12-04T07:40:30Z",
     "tag": "aiup-core-v3.23.2"
   },
   "license": "Apache-2.0",
-  "openIssues": 4,
+  "openIssues": 5,
   "pushedAt": "2026-12-04T07:40:29Z",
   "repo": "AI-Unified-Process/marketplace",
   "sizeKB": 4682,
-  "stars": 177,
+  "stars": 178,
   "weeklyCommits": [
-    23,
     4,
     4,
     0,
@@ -65,6 +64,7 @@
     26,
     6,
     47,
-    4
+    4,
+    0
   ]
 }

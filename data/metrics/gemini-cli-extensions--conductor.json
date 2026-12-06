@@ -1,8 +1,8 @@
 {
   "contributors": 18,
   "createdAt": "2025-12-17T03:25:48Z",
-  "fetchedAt": "2026-12-05T05:24:06.626Z",
-  "forks": 303,
+  "fetchedAt": "2026-12-06T05:24:38.082Z",
+  "forks": 304,
   "latestRelease": {
     "publishedAt": "2026-03-11T15:33:13Z",
     "tag": "conductor-v0.4.1"
@@ -14,7 +14,6 @@
   "sizeKB": 630,
   "stars": 3844,
   "weeklyCommits": [
-    0,
     11,
     9,
     4,
@@ -53,6 +52,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,

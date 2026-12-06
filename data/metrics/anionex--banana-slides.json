@@ -1,8 +1,8 @@
 {
   "contributors": 23,
   "createdAt": "2025-11-29T17:37:26Z",
-  "fetchedAt": "2026-12-05T05:23:04.301Z",
-  "forks": 1799,
+  "fetchedAt": "2026-12-06T05:23:07.130Z",
+  "forks": 1798,
   "latestRelease": {
     "publishedAt": "2026-02-09T11:28:10Z",
     "tag": "v0.4.0"
@@ -12,7 +12,7 @@
   "pushedAt": "2026-12-02T04:35:12Z",
   "repo": "Anionex/banana-slides",
   "sizeKB": 90066,
-  "stars": 16141,
+  "stars": 16149,
   "weeklyCommits": [
     67,
     23,
