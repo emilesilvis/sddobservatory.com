@@ -1,14 +1,14 @@
 {
   "contributors": 74,
   "createdAt": "2023-12-27T22:47:28Z",
-  "fetchedAt": "2026-12-06T05:24:46.050Z",
-  "forks": 142,
+  "fetchedAt": "2026-12-07T05:27:34.577Z",
+  "forks": 143,
   "latestRelease": {
     "publishedAt": "2026-12-02T23:53:03Z",
     "tag": "v2.35.0"
   },
   "license": "MIT",
-  "openIssues": 53,
+  "openIssues": 54,
   "pushedAt": "2026-12-04T21:04:07Z",
   "repo": "joshmedeski/sesh",
   "sizeKB": 70704,
