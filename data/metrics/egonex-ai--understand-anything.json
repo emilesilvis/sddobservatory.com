@@ -1,18 +1,18 @@
 {
   "contributors": 79,
   "createdAt": "2026-03-15T02:30:51Z",
-  "fetchedAt": "2026-12-07T05:26:31.124Z",
-  "forks": 8142,
+  "fetchedAt": "2026-12-08T05:23:49.853Z",
+  "forks": 8148,
   "latestRelease": {
     "publishedAt": "2026-11-15T12:10:30Z",
     "tag": "v2.9.8"
   },
   "license": "MIT",
-  "openIssues": 380,
+  "openIssues": 386,
   "pushedAt": "2026-11-25T06:30:57Z",
   "repo": "Egonex-AI/Understand-Anything",
   "sizeKB": 35722,
-  "stars": 95689,
+  "stars": 95828,
   "weeklyCommits": [
     0,
     0,

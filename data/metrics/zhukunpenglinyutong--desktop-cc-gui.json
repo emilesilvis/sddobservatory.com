@@ -1,17 +1,17 @@
 {
   "contributors": 51,
   "createdAt": "2026-02-03T15:08:25Z",
-  "fetchedAt": "2026-12-07T05:28:13.041Z",
-  "forks": 439,
+  "fetchedAt": "2026-12-08T05:25:24.261Z",
+  "forks": 440,
   "latestRelease": {
     "publishedAt": "2026-12-06T03:45:48Z",
     "tag": "v1.2.8"
   },
   "license": "MIT",
-  "openIssues": 361,
-  "pushedAt": "2026-12-06T03:47:36Z",
+  "openIssues": 363,
+  "pushedAt": "2026-12-08T02:33:43Z",
   "repo": "zhukunpenglinyutong/desktop-cc-gui",
-  "sizeKB": 220804,
+  "sizeKB": 219923,
   "stars": 4656,
   "weeklyCommits": [
     0,

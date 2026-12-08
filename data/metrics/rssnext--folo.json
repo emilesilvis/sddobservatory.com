@@ -1,18 +1,18 @@
 {
-  "contributors": 163,
+  "contributors": 164,
   "createdAt": "2024-04-08T03:23:35Z",
-  "fetchedAt": "2026-12-07T05:26:49.522Z",
-  "forks": 2166,
+  "fetchedAt": "2026-12-08T05:24:07.026Z",
+  "forks": 2170,
   "latestRelease": {
     "publishedAt": "2026-11-15T11:16:07Z",
     "tag": "desktop/v1.18.0"
   },
   "license": "AGPL-3.0",
-  "openIssues": 123,
-  "pushedAt": "2026-12-02T07:45:04Z",
+  "openIssues": 122,
+  "pushedAt": "2026-12-07T15:23:43Z",
   "repo": "RSSNext/Folo",
-  "sizeKB": 79267,
-  "stars": 39433,
+  "sizeKB": 79375,
+  "stars": 39445,
   "weeklyCommits": [
     7,
     7,
@@ -65,6 +65,6 @@
     7,
     0,
     8,
-    0
+    3
   ]
 }
