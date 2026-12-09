@@ -1,15 +1,15 @@
 {
   "contributors": 1,
   "createdAt": "2026-06-11T01:25:13Z",
-  "fetchedAt": "2026-12-06T05:25:31.523Z",
+  "fetchedAt": "2026-12-09T05:29:59.646Z",
   "forks": 1,
   "latestRelease": null,
   "license": "MIT",
   "openIssues": 0,
-  "pushedAt": "2026-10-31T18:35:07Z",
+  "pushedAt": "2026-12-08T14:11:35Z",
   "repo": "webcloudstudio/Drydock",
-  "sizeKB": 72221,
-  "stars": 14,
+  "sizeKB": 75004,
+  "stars": 15,
   "weeklyCommits": [
     0,
     0,
@@ -54,14 +54,14 @@
     43,
     0,
     4,
-    38,
-    220,
+    41,
+    223,
+    112,
     103,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
+    66,
+    65,
+    17,
+    80,
+    9
   ]
 }

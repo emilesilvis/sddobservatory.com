@@ -1,14 +1,14 @@
 {
   "contributors": 5,
   "createdAt": "2026-03-25T19:06:46Z",
-  "fetchedAt": "2026-12-08T05:25:08.209Z",
+  "fetchedAt": "2026-12-09T05:29:43.521Z",
   "forks": 42,
   "latestRelease": {
     "publishedAt": "2026-07-28T16:55:07Z",
     "tag": "v0.3.7"
   },
   "license": "GPL-3.0",
-  "openIssues": 66,
+  "openIssues": 65,
   "pushedAt": "2026-11-10T16:48:43Z",
   "repo": "mmaher88/logitune",
   "sizeKB": 36465,

@@ -1,17 +1,17 @@
 {
-  "contributors": 8,
+  "contributors": 9,
   "createdAt": "2026-02-28T11:21:13Z",
-  "fetchedAt": "2026-12-08T05:23:29.427Z",
-  "forks": 30,
+  "fetchedAt": "2026-12-09T05:27:58.294Z",
+  "forks": 29,
   "latestRelease": {
-    "publishedAt": "2026-12-07T17:22:14Z",
-    "tag": "aiup-core-v3.27.1"
+    "publishedAt": "2026-12-08T07:27:39Z",
+    "tag": "aiup-jooq-v3.5.3"
   },
   "license": "Apache-2.0",
-  "openIssues": 7,
-  "pushedAt": "2026-12-07T17:22:13Z",
+  "openIssues": 5,
+  "pushedAt": "2026-12-08T07:27:38Z",
   "repo": "AI-Unified-Process/marketplace",
-  "sizeKB": 4994,
+  "sizeKB": 4763,
   "stars": 178,
   "weeklyCommits": [
     4,
@@ -65,6 +65,6 @@
     6,
     47,
     4,
-    13
+    15
   ]
 }
