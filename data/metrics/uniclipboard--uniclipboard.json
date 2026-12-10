@@ -1,18 +1,18 @@
 {
   "contributors": 6,
   "createdAt": "2025-03-13T16:03:43Z",
-  "fetchedAt": "2026-12-09T05:28:48.239Z",
-  "forks": 116,
+  "fetchedAt": "2026-12-10T05:28:48.565Z",
+  "forks": 117,
   "latestRelease": {
-    "publishedAt": "2026-12-08T16:08:17Z",
-    "tag": "android/v3.5.0-build.230"
+    "publishedAt": "2026-12-10T02:54:18Z",
+    "tag": "desktop/v2.4.0-build.6"
   },
   "license": "AGPL-3.0",
-  "openIssues": 100,
-  "pushedAt": "2026-12-09T05:24:27Z",
+  "openIssues": 99,
+  "pushedAt": "2026-12-10T05:23:31Z",
   "repo": "UniClipboard/UniClipboard",
-  "sizeKB": 194132,
-  "stars": 2194,
+  "sizeKB": 222865,
+  "stars": 2201,
   "weeklyCommits": [
     0,
     0,
@@ -64,7 +64,7 @@
     200,
     120,
     276,
-    429,
-    206
+    431,
+    272
   ]
 }
