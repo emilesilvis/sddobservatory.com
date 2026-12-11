@@ -1,17 +1,17 @@
 {
   "contributors": 312,
   "createdAt": "2013-12-29T14:17:38Z",
-  "fetchedAt": "2026-12-10T05:29:00.488Z",
+  "fetchedAt": "2026-12-11T05:28:42.703Z",
   "forks": 1055,
   "latestRelease": {
     "publishedAt": "2026-11-30T17:25:06Z",
     "tag": "1.5.76"
   },
   "license": "NOASSERTION",
-  "openIssues": 460,
-  "pushedAt": "2026-12-09T18:00:29Z",
+  "openIssues": 430,
+  "pushedAt": "2026-12-11T04:58:31Z",
   "repo": "akkadotnet/akka.net",
-  "sizeKB": 108844,
+  "sizeKB": 108816,
   "stars": 5093,
   "weeklyCommits": [
     6,
@@ -65,6 +65,6 @@
     33,
     36,
     53,
-    11
+    23
   ]
 }
