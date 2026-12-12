@@ -1,7 +1,7 @@
 {
   "contributors": 33,
   "createdAt": "2025-10-15T15:36:20Z",
-  "fetchedAt": "2026-12-11T05:29:21.824Z",
+  "fetchedAt": "2026-12-12T05:28:01.671Z",
   "forks": 313,
   "latestRelease": {
     "publishedAt": "2026-09-23T14:10:51Z",
@@ -12,7 +12,7 @@
   "pushedAt": "2026-09-24T08:13:44Z",
   "repo": "kayba-ai/agentic-context-engine",
   "sizeKB": 40522,
-  "stars": 2619,
+  "stars": 2620,
   "weeklyCommits": [
     2,
     0,
