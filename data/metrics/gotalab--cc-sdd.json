@@ -1,8 +1,8 @@
 {
   "contributors": 18,
   "createdAt": "2025-07-17T04:41:37Z",
-  "fetchedAt": "2026-12-12T05:27:53.393Z",
-  "forks": 282,
+  "fetchedAt": "2026-12-13T05:27:18.167Z",
+  "forks": 283,
   "latestRelease": {
     "publishedAt": "2026-09-23T07:30:18Z",
     "tag": "v3.1.0"
@@ -14,7 +14,6 @@
   "sizeKB": 7538,
   "stars": 3803,
   "weeklyCommits": [
-    4,
     4,
     1,
     5,
@@ -55,6 +54,7 @@
     0,
     0,
     13,
+    0,
     0,
     0,
     0,

@@ -1,8 +1,8 @@
 {
   "contributors": 10,
   "createdAt": "2026-04-27T13:46:20Z",
-  "fetchedAt": "2026-12-12T05:28:00.528Z",
-  "forks": 45,
+  "fetchedAt": "2026-12-13T05:27:24.215Z",
+  "forks": 44,
   "latestRelease": {
     "publishedAt": "2026-12-11T11:11:58Z",
     "tag": "v1.10.0"
@@ -14,7 +14,6 @@
   "sizeKB": 43986,
   "stars": 636,
   "weeklyCommits": [
-    0,
     0,
     0,
     0,
@@ -65,6 +64,7 @@
     11,
     8,
     5,
-    19
+    19,
+    0
   ]
 }
