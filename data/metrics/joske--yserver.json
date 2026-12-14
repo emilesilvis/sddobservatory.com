@@ -1,7 +1,7 @@
 {
   "contributors": 10,
   "createdAt": "2026-04-27T13:46:20Z",
-  "fetchedAt": "2026-12-13T05:27:24.215Z",
+  "fetchedAt": "2026-12-14T05:31:17.756Z",
   "forks": 44,
   "latestRelease": {
     "publishedAt": "2026-12-11T11:11:58Z",
@@ -12,7 +12,7 @@
   "pushedAt": "2026-12-11T10:26:08Z",
   "repo": "joske/yserver",
   "sizeKB": 43986,
-  "stars": 636,
+  "stars": 635,
   "weeklyCommits": [
     0,
     0,

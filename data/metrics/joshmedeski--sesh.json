@@ -1,7 +1,7 @@
 {
   "contributors": 76,
   "createdAt": "2023-12-27T22:47:28Z",
-  "fetchedAt": "2026-12-13T05:27:23.349Z",
+  "fetchedAt": "2026-12-14T05:31:13.283Z",
   "forks": 144,
   "latestRelease": {
     "publishedAt": "2026-12-12T20:31:21Z",
@@ -12,7 +12,7 @@
   "pushedAt": "2026-12-12T20:31:48Z",
   "repo": "joshmedeski/sesh",
   "sizeKB": 149192,
-  "stars": 2952,
+  "stars": 2953,
   "weeklyCommits": [
     0,
     0,
