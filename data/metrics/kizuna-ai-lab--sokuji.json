@@ -1,7 +1,7 @@
 {
   "contributors": 25,
   "createdAt": "2025-04-14T15:58:15Z",
-  "fetchedAt": "2026-12-14T05:31:27.861Z",
+  "fetchedAt": "2026-12-15T05:29:50.605Z",
   "forks": 238,
   "latestRelease": {
     "publishedAt": "2026-12-13T18:00:28Z",
@@ -12,7 +12,7 @@
   "pushedAt": "2026-12-13T18:00:29Z",
   "repo": "kizuna-ai-lab/sokuji",
   "sizeKB": 218520,
-  "stars": 1575,
+  "stars": 1576,
   "weeklyCommits": [
     2,
     0,

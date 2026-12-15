@@ -1,18 +1,18 @@
 {
-  "contributors": 10,
+  "contributors": 11,
   "createdAt": "2026-04-27T13:46:20Z",
-  "fetchedAt": "2026-12-14T05:31:17.756Z",
+  "fetchedAt": "2026-12-15T05:29:40.892Z",
   "forks": 44,
   "latestRelease": {
     "publishedAt": "2026-12-11T11:11:58Z",
     "tag": "v1.10.0"
   },
   "license": "MIT",
-  "openIssues": 6,
-  "pushedAt": "2026-12-11T10:26:08Z",
+  "openIssues": 4,
+  "pushedAt": "2026-12-14T23:24:34Z",
   "repo": "joske/yserver",
-  "sizeKB": 43986,
-  "stars": 635,
+  "sizeKB": 45038,
+  "stars": 637,
   "weeklyCommits": [
     0,
     0,
@@ -62,9 +62,9 @@
     45,
     17,
     11,
-    8,
+    9,
     5,
     19,
-    0
+    5
   ]
 }

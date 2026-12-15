@@ -1,17 +1,17 @@
 {
   "contributors": 234,
   "createdAt": "2017-02-16T17:15:47Z",
-  "fetchedAt": "2026-12-14T05:31:12.185Z",
+  "fetchedAt": "2026-12-15T05:29:38.433Z",
   "forks": 254,
   "latestRelease": {
     "publishedAt": "2026-12-11T10:04:54Z",
     "tag": "v8.0.14"
   },
   "license": "MIT",
-  "openIssues": 100,
-  "pushedAt": "2026-12-14T03:47:59Z",
+  "openIssues": 101,
+  "pushedAt": "2026-12-15T04:44:41Z",
   "repo": "growilabs/growi",
-  "sizeKB": 227503,
+  "sizeKB": 227625,
   "stars": 1480,
   "weeklyCommits": [
     137,
@@ -62,9 +62,9 @@
     165,
     475,
     534,
-    277,
-    363,
-    396,
-    3
+    281,
+    369,
+    437,
+    16
   ]
 }
