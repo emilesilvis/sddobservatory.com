@@ -1,14 +1,14 @@
 {
   "contributors": 9,
   "createdAt": "2026-02-28T11:21:13Z",
-  "fetchedAt": "2026-12-14T05:29:51.418Z",
-  "forks": 29,
+  "fetchedAt": "2026-12-16T05:22:31.915Z",
+  "forks": 30,
   "latestRelease": {
     "publishedAt": "2026-12-13T10:56:22Z",
     "tag": "aiup-shadleaf-v0.2.1"
   },
   "license": "Apache-2.0",
-  "openIssues": 3,
+  "openIssues": 4,
   "pushedAt": "2026-12-13T10:56:22Z",
   "repo": "AI-Unified-Process/marketplace",
   "sizeKB": 6443,
