@@ -1,18 +1,18 @@
 {
-  "contributors": 81,
+  "contributors": 88,
   "createdAt": "2026-03-15T02:30:51Z",
-  "fetchedAt": "2026-12-16T05:22:53.917Z",
-  "forks": 8209,
+  "fetchedAt": "2026-12-17T05:23:39.372Z",
+  "forks": 8213,
   "latestRelease": {
     "publishedAt": "2026-12-15T19:58:25Z",
     "tag": "v2.10.1"
   },
   "license": "MIT",
-  "openIssues": 390,
-  "pushedAt": "2026-12-16T04:47:22Z",
+  "openIssues": 380,
+  "pushedAt": "2026-12-16T16:19:16Z",
   "repo": "Egonex-AI/Understand-Anything",
-  "sizeKB": 36083,
-  "stars": 96609,
+  "sizeKB": 36720,
+  "stars": 96704,
   "weeklyCommits": [
     0,
     0,
@@ -46,9 +46,9 @@
     22,
     8,
     5,
-    0,
+    1,
     2,
-    0,
+    1,
     0,
     55,
     14,
@@ -56,15 +56,15 @@
     1,
     2,
     6,
-    4,
+    6,
     2,
     0,
-    12,
+    15,
     16,
     3,
-    7,
+    9,
     0,
-    15,
-    66
+    16,
+    119
   ]
 }

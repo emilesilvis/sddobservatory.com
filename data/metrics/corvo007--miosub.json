@@ -1,8 +1,8 @@
 {
   "contributors": 2,
   "createdAt": "2025-11-22T16:42:33Z",
-  "fetchedAt": "2026-12-16T05:23:26.695Z",
-  "forks": 58,
+  "fetchedAt": "2026-12-17T05:24:15.555Z",
+  "forks": 59,
   "latestRelease": {
     "publishedAt": "2026-07-18T17:46:30Z",
     "tag": "v3.1.9"
@@ -12,7 +12,7 @@
   "pushedAt": "2026-12-09T03:44:57Z",
   "repo": "corvo007/MioSub",
   "sizeKB": 142379,
-  "stars": 852,
+  "stars": 851,
   "weeklyCommits": [
     32,
     16,

@@ -1,14 +1,14 @@
 {
   "contributors": 312,
   "createdAt": "2013-12-29T14:17:38Z",
-  "fetchedAt": "2026-12-16T05:23:18.738Z",
+  "fetchedAt": "2026-12-17T05:24:10.891Z",
   "forks": 1055,
   "latestRelease": {
     "publishedAt": "2026-11-30T17:25:06Z",
     "tag": "1.5.76"
   },
   "license": "NOASSERTION",
-  "openIssues": 399,
+  "openIssues": 401,
   "pushedAt": "2026-12-16T01:46:46Z",
   "repo": "akkadotnet/akka.net",
   "sizeKB": 110290,
