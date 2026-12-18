@@ -1,17 +1,17 @@
 {
   "contributors": 32,
   "createdAt": "2014-05-19T19:27:32Z",
-  "fetchedAt": "2026-12-17T05:24:19.767Z",
+  "fetchedAt": "2026-12-18T05:23:33.956Z",
   "forks": 24,
   "latestRelease": {
     "publishedAt": "2026-10-06T06:33:20Z",
     "tag": "20261006_3_1_46"
   },
   "license": "EPL-1.0",
-  "openIssues": 629,
-  "pushedAt": "2026-12-16T13:44:58Z",
+  "openIssues": 624,
+  "pushedAt": "2026-12-17T13:08:59Z",
   "repo": "debrief/debrief",
-  "sizeKB": 1171314,
+  "sizeKB": 1171339,
   "stars": 27,
   "weeklyCommits": [
     0,
@@ -65,6 +65,6 @@
     5,
     41,
     3,
-    6
+    17
   ]
 }

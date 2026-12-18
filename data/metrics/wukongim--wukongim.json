@@ -1,7 +1,7 @@
 {
   "contributors": 23,
   "createdAt": "2023-05-09T01:46:51Z",
-  "fetchedAt": "2026-12-17T05:24:02.947Z",
+  "fetchedAt": "2026-12-18T05:23:20.290Z",
   "forks": 720,
   "latestRelease": {
     "publishedAt": "2026-12-13T08:25:23Z",
@@ -9,10 +9,10 @@
   },
   "license": "Apache-2.0",
   "openIssues": 6,
-  "pushedAt": "2026-12-17T03:59:48Z",
+  "pushedAt": "2026-12-18T05:02:46Z",
   "repo": "WuKongIM/WuKongIM",
-  "sizeKB": 267526,
-  "stars": 5056,
+  "sizeKB": 264584,
+  "stars": 5060,
   "weeklyCommits": [
     2,
     1,
@@ -65,6 +65,6 @@
     11,
     26,
     94,
-    44
+    55
   ]
 }
