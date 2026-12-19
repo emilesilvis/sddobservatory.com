@@ -1,18 +1,18 @@
 {
   "contributors": 167,
   "createdAt": "2025-04-13T14:54:25Z",
-  "fetchedAt": "2026-12-18T05:23:27.088Z",
+  "fetchedAt": "2026-12-19T05:23:49.843Z",
   "forks": 6287,
   "latestRelease": {
     "publishedAt": "2026-12-07T02:39:26Z",
     "tag": "v7.2.1"
   },
   "license": "NOASSERTION",
-  "openIssues": 38,
-  "pushedAt": "2026-12-18T02:55:35Z",
+  "openIssues": 37,
+  "pushedAt": "2026-12-19T03:45:38Z",
   "repo": "bmad-code-org/BMAD-METHOD",
-  "sizeKB": 64002,
-  "stars": 56967,
+  "sizeKB": 64160,
+  "stars": 56999,
   "weeklyCommits": [
     32,
     25,
