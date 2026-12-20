@@ -1,7 +1,7 @@
 {
   "contributors": 18,
   "createdAt": "2025-12-17T03:25:48Z",
-  "fetchedAt": "2026-12-19T05:24:01.287Z",
+  "fetchedAt": "2026-12-20T05:23:46.844Z",
   "forks": 311,
   "latestRelease": {
     "publishedAt": "2026-03-11T15:33:13Z",
@@ -12,9 +12,8 @@
   "pushedAt": "2026-09-01T22:58:24Z",
   "repo": "gemini-cli-extensions/conductor",
   "sizeKB": 630,
-  "stars": 3901,
+  "stars": 3902,
   "weeklyCommits": [
-    9,
     4,
     8,
     2,
@@ -51,6 +50,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,

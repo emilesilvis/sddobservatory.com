@@ -1,15 +1,15 @@
 {
   "contributors": 3,
   "createdAt": "2026-04-26T13:47:10Z",
-  "fetchedAt": "2026-12-19T05:24:31.140Z",
+  "fetchedAt": "2026-12-20T05:24:23.954Z",
   "forks": 544,
   "latestRelease": null,
   "license": "MIT",
   "openIssues": 27,
-  "pushedAt": "2026-12-18T12:52:55Z",
+  "pushedAt": "2026-12-19T12:18:13Z",
   "repo": "sandeco/reversa",
   "sizeKB": 7801,
-  "stars": 2335,
+  "stars": 2337,
   "weeklyCommits": [
     0,
     0,
