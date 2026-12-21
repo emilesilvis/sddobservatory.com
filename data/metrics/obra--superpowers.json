@@ -1,8 +1,8 @@
 {
   "contributors": 44,
   "createdAt": "2025-10-09T19:45:18Z",
-  "fetchedAt": "2026-12-20T05:24:18.693Z",
-  "forks": 30342,
+  "fetchedAt": "2026-12-21T05:26:23.549Z",
+  "forks": 30375,
   "latestRelease": {
     "publishedAt": "2026-12-12T00:03:32Z",
     "tag": "v7.1.0"
@@ -12,9 +12,8 @@
   "pushedAt": "2026-12-18T17:52:18Z",
   "repo": "obra/superpowers",
   "sizeKB": 8675,
-  "stars": 340969,
+  "stars": 341410,
   "weeklyCommits": [
-    9,
     0,
     0,
     2,
@@ -65,6 +64,7 @@
     0,
     0,
     1,
+    0,
     0
   ]
 }

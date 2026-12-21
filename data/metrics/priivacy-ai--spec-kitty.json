@@ -1,18 +1,18 @@
 {
   "contributors": 148,
   "createdAt": "2025-10-09T12:29:47Z",
-  "fetchedAt": "2026-12-20T05:23:15.066Z",
+  "fetchedAt": "2026-12-21T05:25:27.836Z",
   "forks": 212,
   "latestRelease": {
     "publishedAt": "2026-09-09T23:11:18Z",
     "tag": "v3.2.7"
   },
   "license": "MIT",
-  "openIssues": 787,
-  "pushedAt": "2026-12-20T05:00:24Z",
+  "openIssues": 745,
+  "pushedAt": "2026-12-20T23:35:40Z",
   "repo": "Priivacy-ai/spec-kitty",
-  "sizeKB": 339668,
-  "stars": 1789,
+  "sizeKB": 342815,
+  "stars": 1791,
   "weeklyCommits": [
     17,
     21,
@@ -64,7 +64,7 @@
     294,
     130,
     270,
-    456,
-    0
+    468,
+    21
   ]
 }

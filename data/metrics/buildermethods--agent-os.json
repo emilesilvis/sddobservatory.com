@@ -1,7 +1,7 @@
 {
   "contributors": 20,
   "createdAt": "2025-07-16T21:28:59Z",
-  "fetchedAt": "2026-12-20T05:23:35.988Z",
+  "fetchedAt": "2026-12-21T05:25:38.390Z",
   "forks": 833,
   "latestRelease": {
     "publishedAt": "2026-01-20T17:26:20Z",
@@ -12,9 +12,8 @@
   "pushedAt": "2026-10-07T04:18:58Z",
   "repo": "buildermethods/agent-os",
   "sizeKB": 411,
-  "stars": 5705,
+  "stars": 5706,
   "weeklyCommits": [
-    0,
     0,
     0,
     0,
@@ -56,6 +55,7 @@
     0,
     0,
     1,
+    0,
     0,
     0,
     0,
