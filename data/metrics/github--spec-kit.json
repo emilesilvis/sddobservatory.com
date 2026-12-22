@@ -1,18 +1,18 @@
 {
   "contributors": 391,
   "createdAt": "2025-08-21T22:54:31Z",
-  "fetchedAt": "2026-12-21T05:25:56.776Z",
-  "forks": 14028,
+  "fetchedAt": "2026-12-22T05:25:25.973Z",
+  "forks": 14035,
   "latestRelease": {
     "publishedAt": "2026-12-15T17:14:11Z",
     "tag": "v1.5.1"
   },
   "license": "MIT",
-  "openIssues": 221,
-  "pushedAt": "2026-12-17T21:53:24Z",
+  "openIssues": 214,
+  "pushedAt": "2026-12-21T14:47:55Z",
   "repo": "github/spec-kit",
-  "sizeKB": 25304,
-  "stars": 156415,
+  "sizeKB": 25334,
+  "stars": 156501,
   "weeklyCommits": [
     0,
     0,
@@ -65,6 +65,6 @@
     57,
     53,
     21,
-    0
+    1
   ]
 }

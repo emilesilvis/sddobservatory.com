@@ -1,8 +1,8 @@
 {
   "contributors": 9,
   "createdAt": "2026-02-28T11:21:13Z",
-  "fetchedAt": "2026-12-20T05:22:28.571Z",
-  "forks": 31,
+  "fetchedAt": "2026-12-22T05:24:10.208Z",
+  "forks": 32,
   "latestRelease": {
     "publishedAt": "2026-12-19T11:37:12Z",
     "tag": "aiup-core-v3.31.0"
@@ -12,7 +12,7 @@
   "pushedAt": "2026-12-19T11:37:11Z",
   "repo": "AI-Unified-Process/marketplace",
   "sizeKB": 6447,
-  "stars": 183,
+  "stars": 184,
   "weeklyCommits": [
     0,
     2,
