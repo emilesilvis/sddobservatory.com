@@ -1,18 +1,18 @@
 {
   "contributors": 44,
   "createdAt": "2025-10-09T19:45:18Z",
-  "fetchedAt": "2026-12-23T05:24:32.213Z",
-  "forks": 30338,
+  "fetchedAt": "2026-12-24T05:24:40.993Z",
+  "forks": 30359,
   "latestRelease": {
     "publishedAt": "2026-12-12T00:03:32Z",
     "tag": "v7.1.0"
   },
   "license": "MIT",
-  "openIssues": 244,
-  "pushedAt": "2026-12-18T17:52:18Z",
+  "openIssues": 249,
+  "pushedAt": "2026-12-24T02:10:43Z",
   "repo": "obra/superpowers",
-  "sizeKB": 8675,
-  "stars": 342481,
+  "sizeKB": 8589,
+  "stars": 342985,
   "weeklyCommits": [
     0,
     0,

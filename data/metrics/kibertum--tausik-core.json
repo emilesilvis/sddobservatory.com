@@ -1,14 +1,14 @@
 {
   "contributors": 4,
   "createdAt": "2026-04-07T21:00:54Z",
-  "fetchedAt": "2026-12-21T05:25:23.266Z",
+  "fetchedAt": "2026-12-24T05:23:33.221Z",
   "forks": 3,
   "latestRelease": {
     "publishedAt": "2026-12-20T12:44:32Z",
     "tag": "v1.18.2"
   },
   "license": "Apache-2.0",
-  "openIssues": 2,
+  "openIssues": 0,
   "pushedAt": "2026-12-20T12:44:30Z",
   "repo": "Kibertum/tausik-core",
   "sizeKB": 15708,
