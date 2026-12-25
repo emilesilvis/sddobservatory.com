@@ -1,17 +1,17 @@
 {
   "contributors": 162,
   "createdAt": "2016-10-21T00:51:45Z",
-  "fetchedAt": "2026-12-24T05:23:14.541Z",
-  "forks": 978,
+  "fetchedAt": "2026-12-25T05:23:38.593Z",
+  "forks": 979,
   "latestRelease": {
     "publishedAt": "2018-04-13T19:42:46Z",
     "tag": "1.1"
   },
   "license": "NOASSERTION",
-  "openIssues": 488,
-  "pushedAt": "2026-12-24T01:24:47Z",
+  "openIssues": 490,
+  "pushedAt": "2026-12-25T03:14:20Z",
   "repo": "Cloud-CV/EvalAI",
-  "sizeKB": 69585,
+  "sizeKB": 69785,
   "stars": 2054,
   "weeklyCommits": [
     0,
@@ -65,6 +65,6 @@
     1,
     16,
     27,
-    4
+    17
   ]
 }
