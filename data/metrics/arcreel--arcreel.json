@@ -1,18 +1,18 @@
 {
   "contributors": 29,
   "createdAt": "2026-02-07T08:17:10Z",
-  "fetchedAt": "2026-12-25T05:23:31.266Z",
-  "forks": 1518,
+  "fetchedAt": "2026-12-26T05:23:11.622Z",
+  "forks": 1522,
   "latestRelease": {
-    "publishedAt": "2026-12-23T15:09:22Z",
-    "tag": "v1.0.0"
+    "publishedAt": "2026-12-25T15:33:12Z",
+    "tag": "v1.1.0"
   },
   "license": "AGPL-3.0",
-  "openIssues": 49,
-  "pushedAt": "2026-12-25T03:07:07Z",
+  "openIssues": 53,
+  "pushedAt": "2026-12-26T03:53:52Z",
   "repo": "ArcReel/ArcReel",
-  "sizeKB": 264710,
-  "stars": 7803,
+  "sizeKB": 267810,
+  "stars": 7827,
   "weeklyCommits": [
     0,
     0,
@@ -65,6 +65,6 @@
     71,
     99,
     318,
-    78
+    122
   ]
 }
