@@ -1,20 +1,19 @@
 {
   "contributors": 27,
   "createdAt": "2025-04-14T15:58:15Z",
-  "fetchedAt": "2026-12-26T05:24:42.117Z",
+  "fetchedAt": "2026-12-27T05:24:35.126Z",
   "forks": 244,
   "latestRelease": {
-    "publishedAt": "2026-12-24T12:44:35Z",
-    "tag": "v0.60.0"
+    "publishedAt": "2026-12-26T10:40:13Z",
+    "tag": "v0.61.0"
   },
   "license": "AGPL-3.0",
-  "openIssues": 38,
-  "pushedAt": "2026-12-25T21:56:12Z",
+  "openIssues": 39,
+  "pushedAt": "2026-12-26T18:28:22Z",
   "repo": "kizuna-ai-lab/sokuji",
-  "sizeKB": 227038,
-  "stars": 1608,
+  "sizeKB": 223024,
+  "stars": 1609,
   "weeklyCommits": [
-    0,
     10,
     18,
     29,
@@ -65,6 +64,7 @@
     20,
     37,
     17,
-    18
+    21,
+    1
   ]
 }

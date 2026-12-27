@@ -1,7 +1,7 @@
 {
   "contributors": 4,
   "createdAt": "2022-12-15T16:57:06Z",
-  "fetchedAt": "2026-12-26T05:23:15.855Z",
+  "fetchedAt": "2026-12-27T05:23:16.287Z",
   "forks": 5,
   "latestRelease": {
     "publishedAt": "2026-05-02T20:53:11Z",
@@ -14,7 +14,6 @@
   "sizeKB": 979,
   "stars": 33,
   "weeklyCommits": [
-    1,
     15,
     0,
     1,
@@ -65,6 +64,7 @@
     1,
     1,
     4,
-    5
+    5,
+    0
   ]
 }
