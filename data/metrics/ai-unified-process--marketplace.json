@@ -1,17 +1,17 @@
 {
   "contributors": 9,
   "createdAt": "2026-02-28T11:21:13Z",
-  "fetchedAt": "2026-12-27T05:23:02.954Z",
+  "fetchedAt": "2026-12-28T05:25:10.573Z",
   "forks": 32,
   "latestRelease": {
-    "publishedAt": "2026-12-26T20:45:10Z",
-    "tag": "aiup-core-v3.32.0"
+    "publishedAt": "2026-12-27T10:40:31Z",
+    "tag": "aiup-efcore-v0.2.0"
   },
   "license": "Apache-2.0",
-  "openIssues": 7,
-  "pushedAt": "2026-12-27T00:49:02Z",
+  "openIssues": 4,
+  "pushedAt": "2026-12-27T10:40:30Z",
   "repo": "AI-Unified-Process/marketplace",
-  "sizeKB": 6635,
+  "sizeKB": 6837,
   "stars": 185,
   "weeklyCommits": [
     2,
@@ -64,7 +64,7 @@
     4,
     31,
     2,
-    3,
-    0
+    8,
+    5
   ]
 }
