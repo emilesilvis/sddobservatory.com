@@ -1,7 +1,7 @@
 {
   "contributors": 51,
   "createdAt": "2017-01-27T12:12:48Z",
-  "fetchedAt": "2026-12-29T05:30:49.311Z",
+  "fetchedAt": "2026-12-30T05:23:29.716Z",
   "forks": 733,
   "latestRelease": {
     "publishedAt": "2026-12-03T17:12:36Z",
@@ -12,7 +12,7 @@
   "pushedAt": "2026-12-29T03:35:40Z",
   "repo": "Caldis/Mos",
   "sizeKB": 91603,
-  "stars": 22254,
+  "stars": 22265,
   "weeklyCommits": [
     12,
     0,

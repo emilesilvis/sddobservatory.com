@@ -1,17 +1,17 @@
 {
   "contributors": 1,
   "createdAt": "2026-07-08T20:02:36Z",
-  "fetchedAt": "2026-12-29T05:30:38.785Z",
+  "fetchedAt": "2026-12-30T05:23:12.430Z",
   "forks": 0,
   "latestRelease": {
-    "publishedAt": "2026-10-29T23:12:36Z",
-    "tag": "v2.15.0"
+    "publishedAt": "2026-12-29T22:06:57Z",
+    "tag": "v2.22.0"
   },
   "license": "NOASSERTION",
   "openIssues": 0,
-  "pushedAt": "2026-12-29T03:36:43Z",
+  "pushedAt": "2026-12-29T21:45:42Z",
   "repo": "AlexCiortan/setlist",
-  "sizeKB": 5108,
+  "sizeKB": 6932,
   "stars": 2,
   "weeklyCommits": [
     0,
@@ -61,10 +61,10 @@
     0,
     0,
     0,
+    1,
+    1,
     0,
-    0,
-    0,
-    0,
-    0
+    1,
+    1
   ]
 }
