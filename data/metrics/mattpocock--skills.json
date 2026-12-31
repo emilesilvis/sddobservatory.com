@@ -1,18 +1,18 @@
 {
   "contributors": 11,
   "createdAt": "2026-02-03T11:15:53Z",
-  "fetchedAt": "2026-12-30T05:24:44.127Z",
-  "forks": 30561,
+  "fetchedAt": "2026-12-31T05:24:47.385Z",
+  "forks": 30666,
   "latestRelease": {
     "publishedAt": "2026-10-29T10:27:41Z",
     "tag": "v1.3.2"
   },
   "license": "MIT",
-  "openIssues": 230,
+  "openIssues": 238,
   "pushedAt": "2026-12-28T16:13:44Z",
   "repo": "mattpocock/skills",
   "sizeKB": 2767,
-  "stars": 361168,
+  "stars": 362671,
   "weeklyCommits": [
     0,
     0,

@@ -1,17 +1,17 @@
 {
   "contributors": 9,
   "createdAt": "2026-02-28T11:21:13Z",
-  "fetchedAt": "2026-12-30T05:23:08.038Z",
+  "fetchedAt": "2026-12-31T05:23:09.229Z",
   "forks": 33,
   "latestRelease": {
-    "publishedAt": "2026-12-28T16:40:22Z",
-    "tag": "aiup-dotnet-v0.3.0"
+    "publishedAt": "2026-12-30T14:36:12Z",
+    "tag": "aiup-core-v3.36.0"
   },
   "license": "Apache-2.0",
   "openIssues": 8,
-  "pushedAt": "2026-12-28T16:40:21Z",
+  "pushedAt": "2026-12-30T14:36:12Z",
   "repo": "AI-Unified-Process/marketplace",
-  "sizeKB": 6895,
+  "sizeKB": 6959,
   "stars": 186,
   "weeklyCommits": [
     2,
@@ -65,6 +65,6 @@
     31,
     2,
     8,
-    8
+    9
   ]
 }

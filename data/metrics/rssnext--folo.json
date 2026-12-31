@@ -1,8 +1,8 @@
 {
   "contributors": 166,
   "createdAt": "2024-04-08T03:23:35Z",
-  "fetchedAt": "2026-12-30T05:23:52.663Z",
-  "forks": 2177,
+  "fetchedAt": "2026-12-31T05:23:49.806Z",
+  "forks": 2179,
   "latestRelease": {
     "publishedAt": "2026-12-27T15:37:16Z",
     "tag": "desktop/v1.20.0"
@@ -12,7 +12,7 @@
   "pushedAt": "2026-12-29T08:14:02Z",
   "repo": "RSSNext/Folo",
   "sizeKB": 80162,
-  "stars": 39594,
+  "stars": 39597,
   "weeklyCommits": [
     0,
     2,

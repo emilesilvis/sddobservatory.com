@@ -1,18 +1,18 @@
 {
   "contributors": 151,
   "createdAt": "2025-08-05T10:37:45Z",
-  "fetchedAt": "2026-12-30T05:23:36.567Z",
-  "forks": 5325,
+  "fetchedAt": "2026-12-31T05:23:33.363Z",
+  "forks": 5330,
   "latestRelease": {
     "publishedAt": "2026-12-29T04:22:35Z",
     "tag": "v2.5.0"
   },
   "license": "MIT",
-  "openIssues": 277,
-  "pushedAt": "2026-12-29T17:05:03Z",
+  "openIssues": 280,
+  "pushedAt": "2026-12-31T02:51:19Z",
   "repo": "Fission-AI/OpenSpec",
-  "sizeKB": 15465,
-  "stars": 78083,
+  "sizeKB": 15233,
+  "stars": 78121,
   "weeklyCommits": [
     30,
     14,
@@ -65,6 +65,6 @@
     15,
     5,
     6,
-    17
+    18
   ]
 }
