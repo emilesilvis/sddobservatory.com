@@ -1,17 +1,17 @@
 {
   "contributors": 5,
   "createdAt": "2024-09-03T00:16:49Z",
-  "fetchedAt": "2027-01-01T05:26:26.459Z",
+  "fetchedAt": "2027-01-02T05:23:37.969Z",
   "forks": 5,
   "latestRelease": {
     "publishedAt": "2026-12-30T20:54:41Z",
     "tag": "v0.10.1"
   },
   "license": "MIT",
-  "openIssues": 4,
-  "pushedAt": "2027-01-01T01:20:51Z",
+  "openIssues": 2,
+  "pushedAt": "2027-01-01T23:30:11Z",
   "repo": "fabceolin/the_edge_agent",
-  "sizeKB": 36614,
+  "sizeKB": 35423,
   "stars": 34,
   "weeklyCommits": [
     131,
@@ -65,6 +65,6 @@
     0,
     2,
     1,
-    13
+    46
   ]
 }

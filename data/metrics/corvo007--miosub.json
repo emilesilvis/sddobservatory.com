@@ -1,14 +1,14 @@
 {
   "contributors": 2,
   "createdAt": "2025-11-22T16:42:33Z",
-  "fetchedAt": "2027-01-01T05:26:20.930Z",
+  "fetchedAt": "2027-01-02T05:23:35.798Z",
   "forks": 59,
   "latestRelease": {
     "publishedAt": "2026-07-18T17:46:30Z",
     "tag": "v3.1.9"
   },
   "license": "AGPL-3.0",
-  "openIssues": 5,
+  "openIssues": 6,
   "pushedAt": "2026-12-09T03:44:57Z",
   "repo": "corvo007/MioSub",
   "sizeKB": 142379,

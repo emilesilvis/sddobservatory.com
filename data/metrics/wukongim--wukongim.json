@@ -1,8 +1,8 @@
 {
   "contributors": 23,
   "createdAt": "2023-05-09T01:46:51Z",
-  "fetchedAt": "2027-01-01T05:26:08.977Z",
-  "forks": 726,
+  "fetchedAt": "2027-01-02T05:23:27.699Z",
+  "forks": 727,
   "latestRelease": {
     "publishedAt": "2026-12-30T09:35:27Z",
     "tag": "v3.4.6"
@@ -12,7 +12,7 @@
   "pushedAt": "2026-12-31T10:47:57Z",
   "repo": "WuKongIM/WuKongIM",
   "sizeKB": 270647,
-  "stars": 5077,
+  "stars": 5078,
   "weeklyCommits": [
     3,
     2,

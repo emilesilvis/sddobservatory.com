@@ -1,7 +1,7 @@
 {
   "contributors": 234,
   "createdAt": "2017-02-16T17:15:47Z",
-  "fetchedAt": "2027-01-01T05:26:36.963Z",
+  "fetchedAt": "2027-01-02T05:23:45.295Z",
   "forks": 255,
   "latestRelease": {
     "publishedAt": "2026-12-22T14:45:11Z",
@@ -11,7 +11,7 @@
   "openIssues": 106,
   "pushedAt": "2027-01-01T04:35:54Z",
   "repo": "growilabs/growi",
-  "sizeKB": 225944,
+  "sizeKB": 226304,
   "stars": 1486,
   "weeklyCommits": [
     171,

@@ -1,18 +1,18 @@
 {
   "contributors": 120,
   "createdAt": "2025-11-13T22:05:08Z",
-  "fetchedAt": "2027-01-01T05:26:17.839Z",
-  "forks": 1329,
+  "fetchedAt": "2027-01-02T05:23:32.931Z",
+  "forks": 1327,
   "latestRelease": {
     "publishedAt": "2026-12-09T19:57:33Z",
     "tag": "v2.12.0"
   },
   "license": "MIT-0",
-  "openIssues": 359,
-  "pushedAt": "2027-01-01T04:46:51Z",
+  "openIssues": 355,
+  "pushedAt": "2027-01-02T05:07:17Z",
   "repo": "awslabs/aidlc-workflows",
-  "sizeKB": 231502,
-  "stars": 7680,
+  "sizeKB": 226105,
+  "stars": 7691,
   "weeklyCommits": [
     18,
     3,
@@ -65,6 +65,6 @@
     70,
     108,
     67,
-    113
+    123
   ]
 }
